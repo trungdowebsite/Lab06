@@ -1,0 +1,35 @@
+{
+    "customer": {
+        "name": "ĐỖ TIẾN TRUNG",
+        "email": "khuel205@gmail.com",
+        "phone": "0368315806"
+    },
+    "items": [
+        {
+            "name": "IPHONE 14 PRO",
+            "qty": 10,
+            "price": 14000000,
+            "amount": 140000000
+        },
+        {
+            "name": "IPHONE 14",
+            "qty": 20,
+            "price": 11000000,
+            "amount": 220000000
+        },
+        {
+            "name": "IPHONE 14 PRO MAX",
+            "qty": 15,
+            "price": 16000000,
+            "amount": 240000000
+        }
+    ],
+    "subtotal": 600000000,
+    "discount_percent": 10,
+    "discount_amount": 60000000,
+    "vat_percent": 5,
+    "vat_amount": 27000000,
+    "total": 567000000,
+    "payment": "Chuyển khoản",
+    "created_at": "2026-01-11 16:07:43"
+}

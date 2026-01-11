@@ -1,0 +1,26 @@
+[
+    {
+        "id": "B01",
+        "title": "Lập trình PHP",
+        "author": "Nguyễn Văn A",
+        "year": 2023,
+        "category": "Giáo trình",
+        "qty": 5
+    },
+    {
+        "id": "B02",
+        "title": "Cấu trúc dữ liệu",
+        "author": "Trần Văn B",
+        "year": 2022,
+        "category": "Khoa học",
+        "qty": 3
+    },
+    {
+        "id": "S100",
+        "title": "CONAN",
+        "author": "TRUNG",
+        "year": "2005",
+        "category": "Khác",
+        "qty": 14
+    }
+]

@@ -1,0 +1,10 @@
+[
+    {
+        "borrow_id": "PM1768145232",
+        "member_id": "TV01",
+        "book_id": "S100",
+        "borrow_date": "2026-11-01",
+        "due_date": "2026-11-03",
+        "status": "Đang mượn"
+    }
+]
